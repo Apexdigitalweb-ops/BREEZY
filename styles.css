@@ -1,0 +1,553 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+/* Fonte Kayak Sans */
+@font-face {
+    font-family: 'Kayak Sans';
+    src: url('fonts/Kayak Sans Light.otf') format('opentype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Kayak Sans';
+    src: url('fonts/Kayak Sans Light (Italic).otf') format('opentype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Kayak Sans';
+    src: url('fonts/Kayak Sans Regular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Kayak Sans';
+    src: url('fonts/Kayak Sans Regular (Italic).otf') format('opentype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Kayak Sans';
+    src: url('fonts/Kayak Sans Bold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Kayak Sans';
+    src: url('fonts/Kayak Sans Bold (Italic).otf') format('opentype');
+    font-weight: 700;
+    font-style: italic;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Kayak Sans', sans-serif;
+    font-weight: 700;
+    -webkit-text-stroke: 0.3px currentColor;
+    text-shadow: 0 0 0.2px currentColor;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-headline-md,
+.font-headline-xl,
+.font-display-lg,
+button {
+    -webkit-text-stroke: 0.8px currentColor;
+    text-shadow: 0 0 0.4px currentColor;
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.italic-title {
+    font-style: italic;
+    text-transform: uppercase;
+}
+
+.sharp-border {
+    border: 1px solid #926f6b;
+}
+
+.hero-hollow-text {
+    color: transparent;
+    -webkit-text-stroke: 2px #888888;
+    -webkit-font-smoothing: antialiased;
+}
+
+.hero-hollow-red {
+    color: transparent;
+    -webkit-text-stroke: 2px #ba0013;
+    -webkit-font-smoothing: antialiased;
+}
+
+.inverted {
+    clip-path: url("#card-inverted-clip");
+    -webkit-clip-path: url("#card-inverted-clip");
+}
+
+@keyframes marquee {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.animate-marquee {
+    display: flex;
+    width: max-content;
+    animation: marquee 20s linear infinite;
+}
+
+@keyframes spinCar {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.spin-car {
+    animation: spinCar 25s linear infinite;
+}
+
+.hero-text-stroke {
+    -webkit-text-stroke: 1.5px #f4f4f4;
+    paint-order: stroke fill;
+}
+
+/* ============================
+   MOBILE HAMBURGER MENU
+   ============================ */
+#mobile-menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    z-index: 60;
+    -webkit-text-stroke: 0;
+    text-shadow: none;
+}
+
+#mobile-menu-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 45;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(4px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+#mobile-menu-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#mobile-menu-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 55;
+    width: 280px;
+    max-width: 80vw;
+    height: 100dvh;
+    background: #fbf9f8;
+    box-shadow: -4px 0 24px rgba(0, 0, 0, 0.15);
+    transform: translateX(100%);
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    padding: 80px 32px 32px;
+    gap: 8px;
+    overflow-y: auto;
+}
+
+#mobile-menu-panel.active {
+    transform: translateX(0);
+}
+
+#mobile-menu-panel a {
+    display: block;
+    padding: 14px 0;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid #e7bdb8;
+    color: #1b1c1c;
+    transition: color 0.2s;
+    text-decoration: none;
+    -webkit-text-stroke: 0;
+    text-shadow: none;
+}
+
+#mobile-menu-panel a:last-child {
+    border-bottom: none;
+}
+
+#mobile-menu-panel a:hover,
+#mobile-menu-panel a:active {
+    color: #ba0013;
+}
+
+#mobile-menu-panel .mobile-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 24px;
+    padding: 14px 32px;
+    background: #ba0013;
+    color: #fff;
+    border-radius: 9999px;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border: none;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+#mobile-menu-panel .mobile-cta-btn:hover {
+    background: #1b1c1c;
+}
+
+/* ============================
+   RESPONSIVE BREAKPOINTS
+   ============================ */
+
+/* ------ PHONE (max-width: 767px) ------ */
+@media (max-width: 767px) {
+    /* Show hamburger, hide desktop nav links */
+    #mobile-menu-btn {
+        display: flex;
+    }
+
+    /* Nav pill adjustments */
+    nav {
+        padding-left: 16px !important;
+        padding-right: 12px !important;
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+        width: 94% !important;
+        gap: 8px;
+    }
+
+    /* Hide the desktop "Agendar" button in nav on mobile */
+    nav > a.bg-primary {
+        display: none;
+    }
+
+    /* Hero section */
+    #inicio {
+        min-height: 100dvh;
+        padding-top: 80px !important;
+        padding-bottom: 16px !important;
+    }
+
+    #inicio .min-h-\[460px\] {
+        min-height: 280px;
+    }
+
+    /* Hero car image smaller on phones */
+    #inicio .w-\[320px\] {
+        width: 220px !important;
+    }
+
+    /* Hero typography */
+    #hero-title-top,
+    #hero-title-bottom {
+        font-size: clamp(36px, 12vw, 72px) !important;
+        letter-spacing: 0.04em !important;
+    }
+
+    .hero-text-stroke {
+        -webkit-text-stroke: 1px #f4f4f4;
+    }
+
+    /* Price grid: always 2 columns */
+    #inicio .grid-cols-2 {
+        gap: 8px;
+    }
+
+    #inicio .grid-cols-2 > div {
+        padding: 10px !important;
+    }
+
+    #inicio .grid-cols-2 .text-2xl {
+        font-size: 20px !important;
+    }
+
+    /* Services section */
+    #servicos {
+        padding-top: 48px !important;
+        padding-bottom: 48px !important;
+    }
+
+    #servicos h2 {
+        font-size: 28px !important;
+        line-height: 34px !important;
+    }
+
+    #servicos .flex-col.md\:flex-row {
+        align-items: flex-start !important;
+    }
+
+    #servicos .max-w-md {
+        text-align: left !important;
+    }
+
+    /* Service cards: single column with constrained height */
+    #servicos .grid {
+        gap: 20px;
+    }
+
+    #servicos .grid .aspect-square {
+        aspect-ratio: 4/3;
+    }
+
+    #servicos .grid h3 {
+        font-size: 22px !important;
+        line-height: 28px !important;
+    }
+
+    /* Marquee metrics */
+    .animate-marquee .text-headline-xl {
+        font-size: 36px !important;
+        line-height: 40px !important;
+    }
+
+    .animate-marquee .min-w-\[160px\] {
+        min-width: 120px;
+    }
+
+    /* Section 4: A Melhor Lavagem */
+    #sobre-nos {
+        padding-top: 48px !important;
+        padding-bottom: 48px !important;
+        gap: 24px !important;
+    }
+
+    #sobre-nos h2 {
+        font-size: 36px !important;
+        line-height: 40px !important;
+    }
+
+    #sobre-nos button {
+        padding: 14px 32px !important;
+        font-size: 18px !important;
+        width: 100%;
+    }
+
+    /* Section 5: Revitalize */
+    section.h-\[600px\] {
+        height: 400px;
+    }
+
+    section.h-\[600px\] h2 {
+        font-size: 28px !important;
+        line-height: 34px !important;
+    }
+
+    section.h-\[600px\] p {
+        font-size: 15px !important;
+        line-height: 22px !important;
+    }
+
+    /* Section 6: Limpeza Pura */
+    #sobre-nos ~ section h2 {
+        font-size: 28px !important;
+        line-height: 34px !important;
+    }
+
+    /* Testimonials */
+    #depoimentos {
+        padding-top: 48px !important;
+        padding-bottom: 48px !important;
+    }
+
+    #depoimentos h2 {
+        font-size: 28px !important;
+        line-height: 34px !important;
+    }
+
+    #depoimentos .text-headline-md {
+        font-size: 20px !important;
+        line-height: 28px !important;
+    }
+
+    #depoimentos .text-6xl {
+        font-size: 40px !important;
+    }
+
+    /* CTA Section */
+    #contato .bg-primary-container {
+        padding: 32px 20px !important;
+        border-radius: 16px !important;
+    }
+
+    #contato h2 {
+        font-size: 24px !important;
+        line-height: 30px !important;
+    }
+
+    #contato .text-headline-md {
+        font-size: 16px !important;
+        line-height: 24px !important;
+    }
+
+    #contato button {
+        padding: 14px 24px !important;
+        font-size: 16px !important;
+        width: 100%;
+    }
+
+    /* Footer */
+    footer .grid {
+        grid-template-columns: 1fr !important;
+        gap: 24px !important;
+    }
+
+    footer .col-span-2 {
+        grid-column: span 1 !important;
+    }
+
+    /* Scroll car image */
+    #scroll-car-image {
+        width: 100% !important;
+        max-width: 320px !important;
+    }
+}
+
+/* ------ TABLET (768px - 1023px) ------ */
+@media (min-width: 768px) and (max-width: 1023px) {
+    /* Show hamburger on tablet too */
+    #mobile-menu-btn {
+        display: flex;
+    }
+
+    /* Hide desktop nav text links on tablet */
+    nav .hidden.md\:flex {
+        display: none !important;
+    }
+
+    /* Hero car */
+    #inicio .md\:w-\[500px\] {
+        width: 380px !important;
+    }
+
+    /* Hero text */
+    #hero-title-top,
+    #hero-title-bottom {
+        font-size: 80px !important;
+    }
+
+    /* Services: 2-column grid */
+    #servicos .grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+
+    #servicos h2 {
+        font-size: 42px !important;
+        line-height: 48px !important;
+    }
+
+    /* Section 4: A Melhor Lavagem */
+    #sobre-nos h2 {
+        font-size: 52px !important;
+        line-height: 56px !important;
+    }
+
+    /* CTA Section */
+    #contato h2 {
+        font-size: 32px !important;
+        line-height: 38px !important;
+    }
+
+    /* Footer: 3-column on tablet */
+    footer .grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+    }
+}
+
+/* ------ SMALL PHONES (max-width: 374px) ------ */
+@media (max-width: 374px) {
+    nav {
+        padding-left: 12px !important;
+        padding-right: 8px !important;
+    }
+
+    nav .font-headline-md {
+        font-size: 20px !important;
+    }
+
+    #hero-title-top,
+    #hero-title-bottom {
+        font-size: 32px !important;
+        letter-spacing: 0.02em !important;
+    }
+
+    #inicio .w-\[320px\] {
+        width: 180px !important;
+    }
+
+    #inicio .grid-cols-2 .text-2xl {
+        font-size: 18px !important;
+    }
+
+    #sobre-nos h2 {
+        font-size: 28px !important;
+        line-height: 32px !important;
+    }
+
+    #contato h2 {
+        font-size: 20px !important;
+        line-height: 26px !important;
+    }
+}
+
+/* ------ SAFE AREA (notch) ------ */
+@supports (padding: env(safe-area-inset-top)) {
+    nav {
+        padding-top: max(10px, env(safe-area-inset-top)) !important;
+    }
+
+    footer {
+        padding-bottom: env(safe-area-inset-bottom);
+    }
+}
+
+/* Smooth reveal animation for sections */
+@media (prefers-reduced-motion: no-preference) {
+    section {
+        animation: fadeInUp 0.6s ease-out both;
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0.7;
+            transform: translateY(12px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}

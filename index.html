@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>BREEZY | Estética Automotiva e Lavagem Premium</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Tailwind Config -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#e5e2e1",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "inverse-surface": "#303031",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#5d3f3c",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#fbf9f8",
+                        "outline": "#926f6b",
+                        "primary": "#ba0013",
+                        "surface-container-highest": "#e4e2e2",
+                        "tertiary-container": "#717475",
+                        "surface-container-low": "#f5f3f3",
+                        "surface-container-high": "#e9e8e7",
+                        "on-secondary-container": "#636262",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#1b1c1c",
+                        "on-primary-fixed": "#410002",
+                        "surface-tint": "#c00014",
+                        "primary-container": "#e31e24",
+                        "outline-variant": "#e7bdb8",
+                        "inverse-primary": "#ffb4ab",
+                        "inverse-on-surface": "#f2f0f0",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#585b5d",
+                        "error": "#ba1a1a",
+                        "on-background": "#1b1c1c",
+                        "tertiary-fixed-dim": "#c4c7c8",
+                        "on-secondary-fixed-variant": "#474746",
+                        "surface-container": "#efeded",
+                        "tertiary-fixed": "#e1e3e4",
+                        "surface": "#fbf9f8",
+                        "on-tertiary-container": "#f9fbfc",
+                        "primary-fixed-dim": "#ffb4ab",
+                        "surface-variant": "#e4e2e2",
+                        "secondary": "#5f5e5e",
+                        "secondary-container": "#e2dfde",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#93000d",
+                        "surface-dim": "#dbdad9",
+                        "on-primary-container": "#fffafa",
+                        "on-tertiary-fixed-variant": "#444748",
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#fbf9f8",
+                        "on-tertiary-fixed": "#191c1d",
+                        "primary-fixed": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "32px",
+                        "container-max": "1280px",
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "stack-sm": "16px",
+                        "stack-lg": "64px",
+                        "stack-xl": "128px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Kayak Sans", "sans-serif"],
+                        "headline-lg": ["Kayak Sans", "sans-serif"],
+                        "headline-xl": ["Kayak Sans", "sans-serif"],
+                        "body-lg": ["Kayak Sans", "sans-serif"],
+                        "headline-lg-mobile": ["Kayak Sans", "sans-serif"],
+                        "label-md": ["JetBrains Mono", "monospace"],
+                        "headline-md": ["Kayak Sans", "sans-serif"],
+                        "body-md": ["Kayak Sans", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["96px", { "lineHeight": "100px", "fontWeight": "700" }],
+                        "headline-lg": ["40px", { "lineHeight": "44px", "fontWeight": "700" }],
+                        "headline-xl": ["64px", { "lineHeight": "68px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "headline-md": ["32px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-container selection:text-white">
+    <!-- TopNavBar (Formato Pílula Flutuante) -->
+    <nav
+        class="fixed top-4 left-1/2 -translate-x-1/2 w-[92%] max-w-5xl z-50 bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md border border-outline-variant/60 rounded-full px-6 py-3 shadow-xl transition-all flex justify-between items-center">
+        <div
+            class="flex items-center gap-2 font-headline-md text-headline-md italic font-black text-on-surface dark:text-inverse-on-surface tracking-wider">
+            <span class="w-2.5 h-2.5 rounded-full bg-primary inline-block"></span>
+            BREEZY
+        </div>
+        <div class="hidden lg:flex items-center gap-8">
+            <a class="text-primary dark:text-primary-fixed font-bold font-label-md text-label-md transition-colors"
+                href="#inicio">Início</a>
+            <a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors font-label-md text-label-md"
+                href="#servicos">Serviços</a>
+            <a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors font-label-md text-label-md"
+                href="#sobre-nos">Sobre Nós</a>
+            <a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors font-label-md text-label-md"
+                href="#depoimentos">Depoimentos</a>
+            <a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors font-label-md text-label-md"
+                href="#contato">Contato</a>
+        </div>
+        <div class="flex items-center gap-3">
+            <a href="#contato"
+                class="hidden sm:inline-block bg-primary hover:bg-on-surface text-white px-7 py-2.5 rounded-full font-label-md text-label-md uppercase transition-all active:scale-95 duration-150 ease-in-out shadow-md">
+                Agendar
+            </a>
+            <button id="mobile-menu-btn" class="lg:hidden flex items-center justify-center" aria-label="Abrir menu">
+                <span class="material-symbols-outlined text-on-surface text-3xl">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu-overlay"></div>
+
+    <!-- Mobile Menu Slide-in Panel -->
+    <nav id="mobile-menu-panel" aria-label="Menu mobile">
+        <a href="#inicio" class="mobile-nav-link">Início</a>
+        <a href="#servicos" class="mobile-nav-link">Serviços</a>
+        <a href="#sobre-nos" class="mobile-nav-link">Sobre Nós</a>
+        <a href="#depoimentos" class="mobile-nav-link">Depoimentos</a>
+        <a href="#contato" class="mobile-nav-link">Contato</a>
+        <a href="#contato" class="mobile-cta-btn">Agendar Horário</a>
+    </nav>
+
+    <main class="mt-0">
+        <!-- Section 1: Hero (Cobre 100% da tela - Design Inspirado na Referência LUXURY CAR WASH) -->
+        <section id="inicio"
+            class="relative h-screen min-h-[720px] max-h-[1080px] flex flex-col justify-between pt-24 pb-4 px-margin-mobile md:px-gutter overflow-hidden bg-gradient-to-t from-[#e6e6e6] via-[#f4f4f4] to-[#fafafa]">
+            <!-- 1. CAMADA 1: Fundo com padrão sutil de pontos (z-0) -->
+            <div class="absolute inset-0 z-0 opacity-10 pointer-events-none">
+                <div
+                    class="h-full w-full bg-[radial-gradient(#ba0013_1px,transparent_1px)] [background-size:20px_20px]">
+                </div>
+            </div>
+
+            <!-- 2. CAMADA 2: Carro em Rotação Contínua Infinita (z-10) -->
+            <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 pointer-events-none w-[320px] md:w-[500px] lg:w-[620px] max-w-[90vw] flex items-center justify-center">
+                <img src="carro.png" class="w-full h-auto spin-car drop-shadow-2xl opacity-90"
+                    alt="Carro em Rotação Infinita" />
+            </div>
+
+            <!-- Conteúdo Central: Tipografia de Alto Impacto (z-20) -->
+            <div
+                class="my-auto text-center max-w-7xl mx-auto relative w-full flex items-center justify-center min-h-[460px] z-20">
+
+                <!-- 5. CAMADA 5: Texto (Tipografia do Hero 150px com Borda da Cor do Fundo) -->
+                <div
+                    class="relative z-20 select-none flex flex-col items-center justify-center text-center font-black italic w-full antialiased gap-2 md:gap-4">
+                    <!-- Linha 1: ESTÉTICA -->
+                    <span id="hero-title-top"
+                        class="text-primary hero-text-stroke text-[10vw] md:text-[130px] lg:text-[150px] font-black italic block tracking-[0.08em] drop-shadow-sm leading-[0.9]">
+                        ESTÉTICA
+                    </span>
+
+                    <!-- Linha 2: AUTOMOTIVA -->
+                    <span id="hero-title-bottom"
+                        class="text-[#1a1a1a] hero-text-stroke text-[10vw] md:text-[130px] lg:text-[150px] font-black italic block tracking-[0.08em] drop-shadow-sm leading-[0.9]">
+                        AUTOMOTIVA
+                    </span>
+                </div>
+            </div>
+
+            <!-- 3. CAMADA 3: Quadradinho com preço (Barra Inferior de Preços z-30) -->
+            <div class="w-full max-w-container-max mx-auto border-t border-outline-variant/60 pt-4 relative z-30">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 divide-x-0 md:divide-x divide-outline-variant/40">
+                    <div
+                        class="p-3 md:p-4 bg-surface-container-low/80 backdrop-blur-sm border border-outline-variant/50 flex flex-col justify-between">
+                        <div class="font-label-md text-xs text-on-surface-variant uppercase tracking-wider">BASIC WASH
+                        </div>
+                        <div class="font-headline-md text-2xl md:text-3xl font-black italic text-primary mt-1">R$ 60
+                        </div>
+                    </div>
+                    <div
+                        class="p-3 md:p-4 bg-surface-container-low/80 backdrop-blur-sm border border-outline-variant/50 flex flex-col justify-between">
+                        <div class="font-label-md text-xs text-on-surface-variant uppercase tracking-wider">ELITE DETAIL
+                        </div>
+                        <div class="font-headline-md text-2xl md:text-3xl font-black italic text-primary mt-1">R$ 250
+                        </div>
+                    </div>
+                    <div
+                        class="p-3 md:p-4 bg-surface-container-low/80 backdrop-blur-sm border border-outline-variant/50 hidden md:flex flex-col justify-between">
+                        <div class="font-label-md text-xs text-on-surface-variant uppercase tracking-wider">PROTEÇÃO
+                            CERÂMICA</div>
+                        <div class="font-headline-md text-2xl md:text-3xl font-black italic text-primary mt-1">R$ 1.200
+                        </div>
+                    </div>
+                    <div
+                        class="p-3 md:p-4 bg-surface-container-low/80 backdrop-blur-sm border border-outline-variant/50 hidden md:flex flex-col justify-between">
+                        <div class="font-label-md text-xs text-on-surface-variant uppercase tracking-wider">HIGIENE
+                            INTERNA</div>
+                        <div class="font-headline-md text-2xl md:text-3xl font-black italic text-primary mt-1">R$ 180
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Our Best Services -->
+        <section id="servicos" class="py-stack-xl px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+            <!-- Definição SVG do ClipPath Responsivo Invertido (sem display:none para registro correto no navegador) -->
+            <svg width="0" height="0" class="absolute w-0 h-0 pointer-events-none opacity-0 overflow-hidden"
+                aria-hidden="true">
+                <defs>
+                    <clipPath id="card-inverted-clip" clipPathUnits="objectBoundingBox">
+                        <path
+                            d="M 0.05,0 H 0.60 A 0.07,0.07 0 0 1 0.67,0.07 V 0.07 A 0.07,0.07 0 0 0 0.74,0.14 H 0.93 A 0.07,0.07 0 0 1 1,0.22 V 1 H 0 V 0.05 A 0.05,0.05 0 0 1 0.05,0 Z" />
+                    </clipPath>
+                </defs>
+            </svg>
+
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 md:mb-stack-lg gap-4 md:gap-gutter">
+                <h2 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl italic-title">NOSSOS MELHORES <span
+                        class="text-primary">SERVIÇOS</span></h2>
+                <div class="max-w-md text-secondary font-body-md text-left md:text-right">
+                    Precisão técnica em cada detalhe. Utilizamos os melhores produtos do mundo para garantir que seu
+                    veículo saia com brilho de showroom.
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+                <!-- Card 1 -->
+                <div class="group relative h-full flex flex-col">
+                    <!-- Botão Circular Flutuante FORA do Card (Sem Zoom, Mais Esquerda no Mobile, Borda Laranja no Hover) -->
+                    <div
+                        class="absolute top-1 right-8 md:right-4 bg-white w-16 h-16 rounded-full border border-outline-variant group-hover:border-primary flex items-center justify-center shadow-md z-30 transition-colors pointer-events-auto">
+                        <span class="material-symbols-outlined text-primary text-3xl">local_car_wash</span>
+                    </div>
+
+                    <!-- Container do Card (Borda Grande com Recorte Invertido) -->
+                    <div
+                        class="inverted p-[1.5px] bg-[#d5d5d5] group-hover:bg-primary transition-colors h-full flex flex-col flex-1">
+                        <div class="inverted bg-surface w-full h-full flex-1 flex flex-col justify-between">
+                            <div class="aspect-square relative overflow-hidden">
+                                <img class="object-cover w-full h-full" data-alt="Detailing foam wash"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6S63sNRdGsHPBJyS76KpJckV30bhhZ7AelyJ_IyRzBA2kT_5SyPXEXQooYzHawbJAIWhuHuechJ6YQbI0aVMdGqUbId4HbwyZ6cJapJisTPeeQyf3SUiPNFoJAzL2X7oSsAKpsrjkWJz3Xwed-6WJM3cE6-uIzSfIZR2PlJ56XmGTrNQPqAep6Pa-5Z34qLjkhDqBHV5c_0pgsGXK2Qi07-lIoQaVAonfHcOTfWwLtcZSztiR3cNfxg" />
+                            </div>
+                            <div class="p-6 flex-1 flex flex-col justify-between">
+                                <div>
+                                    <h3 class="font-headline-md text-headline-md uppercase mb-2">Lavagem Detalhada</h3>
+                                    <p class="text-secondary font-body-md mb-4">Remoção completa de contaminantes com
+                                        técnicas que não agridem a pintura.</p>
+                                </div>
+                                <div class="font-label-md text-primary text-xs uppercase">Premium Foam • Iron Removal
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="group relative h-full flex flex-col">
+                    <!-- Botão Circular Flutuante FORA do Card (Sem Zoom, Mais Esquerda no Mobile, Borda Laranja no Hover) -->
+                    <div
+                        class="absolute top-1 right-8 md:right-4 bg-white w-16 h-16 rounded-full border border-outline-variant group-hover:border-primary flex items-center justify-center shadow-md z-30 transition-colors pointer-events-auto">
+                        <span class="material-symbols-outlined text-primary text-3xl">shield_lock</span>
+                    </div>
+
+                    <!-- Container do Card (Borda Grande com Recorte Invertido) -->
+                    <div
+                        class="inverted p-[1.5px] bg-[#d5d5d5] group-hover:bg-primary transition-colors h-full flex flex-col flex-1">
+                        <div class="inverted bg-surface w-full h-full flex-1 flex flex-col justify-between">
+                            <div class="aspect-square relative overflow-hidden">
+                                <img class="object-cover w-full h-full" data-alt="Wheel ceramic protection"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Hni1M5c-QNHCV95m8pbW2_8nw1_NjbL-mkqq7IhRwlA0Efh2Sb5NIe_9ACd6dTq2iPRRq7Sp1p9ETm37SXGaFQTX_3Zlh4wViqbmW1ga2qL0H7DzUYPpKR1QfNg7ckr6L7pHSg6lDUlNtbB733pjERAyf4LECW3zy1-hT3ort4Z9qU0QWZbgUKBZb5x_1RT6hN8sxom3uuE7o_bc5Q9U1m-eAopDvxKcBx-c80FljHocmY8L4HCRTA" />
+                            </div>
+                            <div class="p-6 flex-1 flex flex-col justify-between">
+                                <div>
+                                    <h3 class="font-headline-md text-headline-md uppercase mb-2">Vitrificação</h3>
+                                    <p class="text-secondary font-body-md mb-4">Proteção de cerâmica de alta dureza com
+                                        durabilidade de até 3 anos.</p>
+                                </div>
+                                <div class="font-label-md text-primary text-xs uppercase">9H Coating • Hydrophobic</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="group relative h-full flex flex-col">
+                    <!-- Botão Circular Flutuante FORA do Card (Sem Zoom, Mais Esquerda no Mobile, Borda Laranja no Hover) -->
+                    <div
+                        class="absolute top-1 right-8 md:right-4 bg-white w-16 h-16 rounded-full border border-outline-variant group-hover:border-primary flex items-center justify-center shadow-md z-30 transition-colors pointer-events-auto">
+                        <span class="material-symbols-outlined text-primary text-3xl">sanitizer</span>
+                    </div>
+
+                    <!-- Container do Card (Borda Grande com Recorte Invertido) -->
+                    <div
+                        class="inverted p-[1.5px] bg-[#d5d5d5] group-hover:bg-primary transition-colors h-full flex flex-col flex-1">
+                        <div class="inverted bg-surface w-full h-full flex-1 flex flex-col justify-between">
+                            <div class="aspect-square relative overflow-hidden">
+                                <img class="object-cover w-full h-full" data-alt="Interior detailing"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuNtZerIpInD4x1BVQzhpP86a0toLSrD-Ag59hLqdKeE2mH55Tou37HfkYJot_dkyRg3dIbp_m9n5sgA6ke79jUtM6gKQIRpzMxL6mE7YNYiWuU_nqu8lUSX5Mq236LbDt6m06-eSCBowrN3Zolg2DHZZjoPtjqBIximgTyGT4qzoWDPnHeRJGI9DLhtD0eqxzMffMKU0gfxg1mNxsXLSY-9cCOEZoEa2Ob_4DZJaKUtUyBybBoL0_6Q" />
+                            </div>
+                            <div class="p-6 flex-1 flex flex-col justify-between">
+                                <div>
+                                    <h3 class="font-headline-md text-headline-md uppercase mb-2">Higienização</h3>
+                                    <p class="text-secondary font-body-md mb-4">Limpeza profunda do interior com
+                                        extração e oxi-sanitização completa.</p>
+                                </div>
+                                <div class="font-label-md text-primary text-xs uppercase">Leather Care • Ozone Therapy
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="group relative h-full flex flex-col">
+                    <!-- Botão Circular Flutuante FORA do Card (Sem Zoom, Mais Esquerda no Mobile, Borda Laranja no Hover) -->
+                    <div
+                        class="absolute top-1 right-8 md:right-4 bg-white w-16 h-16 rounded-full border border-outline-variant group-hover:border-primary flex items-center justify-center shadow-md z-30 transition-colors pointer-events-auto">
+                        <span class="material-symbols-outlined text-primary text-3xl">auto_awesome</span>
+                    </div>
+
+                    <!-- Container do Card (Borda Grande com Recorte Invertido) -->
+                    <div
+                        class="inverted p-[1.5px] bg-[#d5d5d5] group-hover:bg-primary transition-colors h-full flex flex-col flex-1">
+                        <div class="inverted bg-surface w-full h-full flex-1 flex flex-col justify-between">
+                            <div class="aspect-square relative overflow-hidden">
+                                <img class="object-cover w-full h-full" data-alt="Paint correction polish"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPwKllCo-sWXFGd77IMWhTq-yFzHpi1sO-V5iQT2OvuNZoPUu18FT5Z5RNTPgTjFh-wPyAgDDJkvYXNnN3a9E87pnr9V_IeUDsWrlunAYPstDk3QwLYKX-7s-y89pjq_ZoC-MJqjL_NFdVXFUA3xzY9oDf7XPl6UKwJNdaF89d4j5EXckeFcBmJDs-GMpPR-ujjMtBTmxDpG6IF0g6lR37voCzf_BgVpoEbsNdTga-3vPnRc9b43bg0g" />
+                            </div>
+                            <div class="p-6 flex-1 flex flex-col justify-between">
+                                <div>
+                                    <h3 class="font-headline-md text-headline-md uppercase mb-2">Polimento Técnico</h3>
+                                    <p class="text-secondary font-body-md mb-4">Correção de pintura nível profissional
+                                        para brilho espelhado absoluto.</p>
+                                </div>
+                                <div class="font-label-md text-primary text-xs uppercase">Multi-Stage • Paint Correction
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Metrics (Carrossel Infinito) -->
+        <section
+            class="bg-on-surface text-white py-stack-lg overflow-hidden relative border-y border-outline-variant/30 select-none">
+            <div class="w-full overflow-hidden relative">
+                <div class="animate-marquee flex items-center gap-16 md:gap-24 whitespace-nowrap">
+                    <!-- Bloco 1 de Métricas -->
+                    <div class="flex items-center gap-16 md:gap-24">
+                        <div class="flex flex-col text-center min-w-[160px]">
+                            <span class="font-headline-xl text-headline-xl text-primary font-black italic">268%</span>
+                            <span class="font-label-md text-secondary-fixed-dim uppercase tracking-tighter">MAIS
+                                BRILHO</span>
+                        </div>
+                        <div class="flex flex-col text-center min-w-[160px]">
+                            <span class="font-headline-xl text-headline-xl text-primary font-black italic">2.5X</span>
+                            <span class="font-label-md text-secondary-fixed-dim uppercase tracking-tighter">PROTEÇÃO
+                                UV</span>
+                        </div>
+                        <div class="flex flex-col text-center min-w-[160px]">
+                            <span class="font-headline-xl text-headline-xl text-primary font-black italic">16+</span>
+                            <span class="font-label-md text-secondary-fixed-dim uppercase tracking-tighter">ANOS DE
+                                EXP.</span>
+                        </div>
+                        <div class="flex flex-col text-center min-w-[160px]">
+                            <span class="font-headline-xl text-headline-xl text-primary font-black italic">7+</span>
+                            <span class="font-label-md text-secondary-fixed-dim uppercase tracking-tighter">HORAS POR
+                                CARRO</span>
+                        </div>
+                    </div>
+                    <!-- Bloco 2 de Métricas (Duplicado para Loop Infinito Contínuo) -->
+                    <div class="flex items-center gap-16 md:gap-24">
+                        <div class="flex flex-col text-center min-w-[160px]">
+                            <span class="font-headline-xl text-headline-xl text-primary font-black italic">268%</span>
+                            <span class="font-label-md text-secondary-fixed-dim uppercase tracking-tighter">MAIS
+                                BRILHO</span>
+                        </div>
+                        <div class="flex flex-col text-center min-w-[160px]">
+                            <span class="font-headline-xl text-headline-xl text-primary font-black italic">2.5X</span>
+                            <span class="font-label-md text-secondary-fixed-dim uppercase tracking-tighter">PROTEÇÃO
+                                UV</span>
+                        </div>
+                        <div class="flex flex-col text-center min-w-[160px]">
+                            <span class="font-headline-xl text-headline-xl text-primary font-black italic">16+</span>
+                            <span class="font-label-md text-secondary-fixed-dim uppercase tracking-tighter">ANOS DE
+                                EXP.</span>
+                        </div>
+                        <div class="flex flex-col text-center min-w-[160px]">
+                            <span class="font-headline-xl text-headline-xl text-primary font-black italic">7+</span>
+                            <span class="font-label-md text-secondary-fixed-dim uppercase tracking-tighter">HORAS POR
+                                CARRO</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: A Melhor Lavagem -->
+        <section id="sobre-nos"
+            class="py-12 md:py-stack-xl flex flex-col md:flex-row items-center gap-8 md:gap-stack-lg max-w-container-max mx-auto px-margin-mobile md:px-gutter overflow-hidden">
+            <div class="md:w-1/2">
+                <h2 class="font-display-lg text-headline-lg-mobile md:text-headline-xl lg:text-display-lg italic-title mb-stack-sm leading-none">A
+                    MELHOR <br /><span class="text-primary">LAVAGEM</span></h2>
+                <p class="text-body-md md:text-body-lg font-body-md md:font-body-lg text-secondary mb-6 md:mb-stack-md max-w-lg">
+                    Experimente a essência do design contemporâneo e da sofisticação com nossa lavagem meticulosa. Cada
+                    curva do seu veículo é tratada com produtos biodegradáveis de alta performance.
+                </p>
+                <button
+                    class="bg-primary text-white px-8 md:px-12 py-4 md:py-5 rounded-full font-headline-md text-body-lg md:text-headline-md uppercase tracking-wide hover:bg-on-surface transition-all shadow-md active:scale-95 w-full md:w-auto">
+                    Agendar Agora
+                </button>
+            </div>
+            <div class="md:w-1/2 relative flex items-center justify-center">
+                <img class="relative z-10 w-full h-auto max-w-xs sm:max-w-sm md:max-w-xl lg:max-w-2xl drop-shadow-2xl object-contain mx-auto" alt="Carro 1 - A Melhor Lavagem"
+                    src="carro1.png" />
+            </div>
+        </section>
+
+        <!-- Section 5: Revitalize seu Carro -->
+        <section class="relative h-[400px] md:h-[600px] flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <div class="w-full h-full bg-cover bg-center"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCHUDlvnUPtLwsLyCsw7AXLC7yrwgCfQh22ZHjLzZMmp44deF1GfVdLMoI7rKs9v7XiZ_p_Y4IEKImNV9JelS7GEmHi5bqrphlA6G-XYhg-NLYAEvqzJD8JN0m01QVFkQPlzm1GReWN9Z776-8-fkDX5GxZRMg7FcfnC7Hrr1YZ6dq92Mseh93P_OGaX75oakPX8h7N5JmUju5WMSyOt8OHkZDCwiEC-dtzJwmH1jUOmRb2Eg5_2MKwCQ')">
+                </div>
+                <div class="absolute inset-0 bg-on-surface/60 backdrop-blur-[2px]"></div>
+            </div>
+            <div class="relative z-10 text-center px-6 md:px-margin-mobile max-w-3xl">
+                <h2 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl lg:text-display-lg italic-title text-white mb-4 md:mb-stack-sm">
+                    REVITALIZE SEU CARRO</h2>
+                <p class="text-body-md md:text-body-lg font-body-md md:font-body-lg text-secondary-fixed mb-4 md:mb-stack-md">
+                    Da poeira ao brilho absoluto. Nossos especialistas garantem que cada detalhe seja restaurado à
+                    perfeição, devolvendo o orgulho de dirigir sua máquina.
+                </p>
+            </div>
+        </section>
+
+        <!-- Section 6: Limpeza Pura -->
+        <section
+            class="py-12 md:py-stack-xl max-w-container-max mx-auto px-margin-mobile md:px-gutter grid md:grid-cols-2 gap-8 md:gap-stack-lg items-center overflow-hidden">
+            <div class="order-2 md:order-1 flex items-center justify-center py-4">
+                <img id="scroll-car-image" class="w-full max-w-[320px] md:max-w-xl lg:max-w-2xl h-auto drop-shadow-2xl transition-transform duration-75 ease-out object-contain mx-auto" alt="Carro 2 - Limpeza Pura" src="carro2.png" />
+            </div>
+            <div class="order-1 md:order-2">
+                <h2 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl italic-title mb-4 md:mb-stack-sm">LIMPEZA <span
+                        class="text-primary">PURA</span></h2>
+                <p class="text-body-md text-secondary mb-6 md:mb-stack-md">
+                    Nossa precisão encontra a pureza. Um cuidado impecável para o seu veículo, por dentro e por fora,
+                    garantindo que cada detalhe brilhe com uma luz única.
+                </p>
+                <ul class="space-y-3 md:space-y-4 font-label-md text-on-surface text-xs md:text-sm">
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary flex-shrink-0"
+                            style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        APP MOBILE PARA AGENDAMENTO FÁCIL
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary flex-shrink-0"
+                            style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        PAGAMENTO SEGURO E RÁPIDO
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary flex-shrink-0"
+                            style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        SISTEMA DE SEGURANÇA 24H NO PÁTIO
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="material-symbols-outlined text-primary flex-shrink-0"
+                            style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        EQUIPE TÉCNICA ESPECIALIZADA
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Section 7: Testimonials Carousel -->
+        <section id="depoimentos" class="bg-surface-container py-12 md:py-stack-xl px-4 md:px-margin-mobile">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="font-label-md text-primary mb-4 uppercase tracking-[0.2em]">Depoimentos</div>
+                <h2 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl italic-title mb-6 md:mb-stack-md">O QUE DIZEM NOSSOS <span
+                        class="text-primary">CLIENTES</span></h2>
+                <div id="testimonial-carousel" class="relative px-4 md:px-gutter">
+                    <span
+                        class="material-symbols-outlined text-4xl md:text-6xl text-primary opacity-20 absolute -top-6 md:-top-10 left-0 pointer-events-none">format_quote</span>
+
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide" data-slide="0">
+                        <p class="text-body-lg md:text-headline-md font-body-lg md:font-headline-md italic leading-tight text-on-surface mb-6 md:mb-stack-md">
+                            "Levei meu Civic pra Breezy achando que era só mais uma lavagem. Cara, eu quase não reconheci
+                            o carro quando fui buscar. Até cheiro de carro novo voltou! Virou rotina agora, todo mês tô lá."
+                        </p>
+                        <div class="flex flex-col items-center gap-2">
+                            <img class="w-16 h-16 md:w-20 md:h-20 rounded-full object-cover border-2 border-primary"
+                                alt="Cliente Lucas Ferreira"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNSm7-BWenT7sVOzvVNFz-J0gPz1ElRoNs5g0K0RuD9zRT4ZmjHSvPGSNzmkNlaCZEkeKtRsS8_DDiTw8rY2Q9z9V9yNR1in_Qhl1ntpDGkzgwC7ZOhHnqp-9BtANGKnUC_0ZZ9gug9gxpDBN8TQbNK7GGdVhLJjNSly-43L5-NTH_7TUiuTQcll7cpSg17h89p09HBOBBk3HgRwEqw8rNd_Ea9gqNvZJO5ycX2iokbs6_o3crR3SKwA" />
+                            <div>
+                                <div class="font-headline-md text-body-lg md:text-headline-md">LUCAS FERREIRA</div>
+                                <div class="font-label-md text-secondary uppercase text-xs">Entusiasta Automotivo</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide hidden" data-slide="1">
+                        <p class="text-body-lg md:text-headline-md font-body-lg md:font-headline-md italic leading-tight text-on-surface mb-6 md:mb-stack-md">
+                            "Com três crianças, meu SUV vivia destruído — suco, biscoito, areia de praia... A higienização
+                            interna da Breezy salvou meu banco de couro. Meu marido achou que eu tinha trocado de carro!"
+                        </p>
+                        <div class="flex flex-col items-center gap-2">
+                            <img class="w-16 h-16 md:w-20 md:h-20 rounded-full object-cover border-2 border-primary"
+                                alt="Cliente Camila Santos"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6S63sNRdGsHPBJyS76KpJckV30bhhZ7AelyJ_IyRzBA2kT_5SyPXEXQooYzHawbJAIWhuHuechJ6YQbI0aVMdGqUbId4HbwyZ6cJapJisTPeeQyf3SUiPNFoJAzL2X7oSsAKpsrjkWJz3Xwed-6WJM3cE6-uIzSfIZR2PlJ56XmGTrNQPqAep6Pa-5Z34qLjkhDqBHV5c_0pgsGXK2Qi07-lIoQaVAonfHcOTfWwLtcZSztiR3cNfxg" />
+                            <div>
+                                <div class="font-headline-md text-body-lg md:text-headline-md">CAMILA SANTOS</div>
+                                <div class="font-label-md text-secondary uppercase text-xs">Mãe de 3 · Cliente há 2 anos</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide hidden" data-slide="2">
+                        <p class="text-body-lg md:text-headline-md font-body-lg md:font-headline-md italic leading-tight text-on-surface mb-6 md:mb-stack-md">
+                            "Rodo 300km por dia no app e o carro é meu cartão de visita. Desde que comecei a fazer a
+                            lavagem detalhada na Breezy, minha nota subiu pra 4.98 e os passageiros sempre elogiam. Investimento que se paga."
+                        </p>
+                        <div class="flex flex-col items-center gap-2">
+                            <img class="w-16 h-16 md:w-20 md:h-20 rounded-full object-cover border-2 border-primary"
+                                alt="Cliente Rafael Oliveira"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Hni1M5c-QNHCV95m8pbW2_8nw1_NjbL-mkqq7IhRwlA0Efh2Sb5NIe_9ACd6dTq2iPRRq7Sp1p9ETm37SXGaFQTX_3Zlh4wViqbmW1ga2qL0H7DzUYPpKR1QfNg7ckr6L7pHSg6lDUlNtbB733pjERAyf4LECW3zy1-hT3ort4Z9qU0QWZbgUKBZb5x_1RT6hN8sxom3uuE7o_bc5Q9U1m-eAopDvxKcBx-c80FljHocmY8L4HCRTA" />
+                            <div>
+                                <div class="font-headline-md text-body-lg md:text-headline-md">RAFAEL OLIVEIRA</div>
+                                <div class="font-label-md text-secondary uppercase text-xs">Motorista de App · 99 e Uber</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4 -->
+                    <div class="testimonial-slide hidden" data-slide="3">
+                        <p class="text-body-lg md:text-headline-md font-body-lg md:font-headline-md italic leading-tight text-on-surface mb-6 md:mb-stack-md">
+                            "Fiz a vitrificação cerâmica no meu Golf GTI preto e já faz 8 meses — a água ainda escorre
+                            como no primeiro dia. Nunca mais encero carro na vida. O pessoal da Breezy manja demais."
+                        </p>
+                        <div class="flex flex-col items-center gap-2">
+                            <img class="w-16 h-16 md:w-20 md:h-20 rounded-full object-cover border-2 border-primary"
+                                alt="Cliente Thiago Mendes"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuNtZerIpInD4x1BVQzhpP86a0toLSrD-Ag59hLqdKeE2mH55Tou37HfkYJot_dkyRg3dIbp_m9n5sgA6ke79jUtM6gKQIRpzMxL6mE7YNYiWuU_nqu8lUSX5Mq236LbDt6m06-eSCBowrN3Zolg2DHZZjoPtjqBIximgTyGT4qzoWDPnHeRJGI9DLhtD0eqxzMffMKU0gfxg1mNxsXLSY-9cCOEZoEa2Ob_4DZJaKUtUyBybBoL0_6Q" />
+                            <div>
+                                <div class="font-headline-md text-body-lg md:text-headline-md">THIAGO MENDES</div>
+                                <div class="font-label-md text-secondary uppercase text-xs">Colecionador · Club VW</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Arrows + Dots -->
+                    <div class="flex justify-center items-center gap-4 mt-6 md:mt-stack-md">
+                        <button id="testimonial-prev"
+                            class="w-11 h-11 md:w-12 md:h-12 rounded-full flex items-center justify-center border border-outline-variant hover:bg-primary hover:text-white transition-colors">
+                            <span class="material-symbols-outlined">arrow_back</span>
+                        </button>
+                        <div id="testimonial-dots" class="flex items-center gap-2">
+                            <button class="testimonial-dot w-2.5 h-2.5 rounded-full bg-primary transition-all" data-dot="0"></button>
+                            <button class="testimonial-dot w-2.5 h-2.5 rounded-full bg-outline-variant transition-all" data-dot="1"></button>
+                            <button class="testimonial-dot w-2.5 h-2.5 rounded-full bg-outline-variant transition-all" data-dot="2"></button>
+                            <button class="testimonial-dot w-2.5 h-2.5 rounded-full bg-outline-variant transition-all" data-dot="3"></button>
+                        </div>
+                        <button id="testimonial-next"
+                            class="w-11 h-11 md:w-12 md:h-12 rounded-full flex items-center justify-center bg-primary text-white hover:bg-on-surface transition-colors">
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 8: Contato & Agendamento CTA -->
+        <section id="contato" class="max-w-container-max mx-auto px-4 md:px-gutter py-12 md:py-stack-xl">
+            <div
+                class="bg-primary-container text-on-primary-container p-8 md:p-stack-lg lg:p-stack-xl flex flex-col items-center text-center rounded-2xl md:rounded-3xl shadow-xl">
+                <h2 class="font-display-lg text-headline-lg-mobile md:text-headline-xl italic-title mb-4 md:mb-stack-sm text-white">
+                    MAIS DE 2.000 CLIENTES SATISFEITOS.</h2>
+                <p class="font-headline-md text-body-lg md:text-headline-md text-white/90 mb-8 md:mb-stack-lg">AGENDE O SEU VEÍCULO HOJE MESMO E
+                    SINTA A DIFERENÇA.</p>
+                <div class="flex flex-col md:flex-row gap-4 md:gap-gutter w-full justify-center">
+                    <button
+                        class="bg-white text-primary px-8 md:px-12 py-4 md:py-5 rounded-full font-headline-md text-body-lg md:text-headline-md uppercase flex items-center justify-center gap-3 hover:bg-on-surface hover:text-white transition-all shadow-lg active:scale-95 w-full md:w-auto">
+                        <span class="material-symbols-outlined">calendar_today</span>
+                        Agendar Horário
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer
+        class="bg-surface-container-highest dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+        <div
+            class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-6 md:gap-stack-md px-4 md:px-gutter py-10 md:py-stack-lg max-w-container-max mx-auto">
+            <div class="sm:col-span-2 md:col-span-1">
+                <div
+                    class="font-headline-md text-headline-md italic font-black text-on-surface dark:text-inverse-on-surface mb-4">
+                    BREEZY</div>
+                <p class="text-body-md text-on-surface-variant mb-4">Mantendo seu carro limpo, sempre.</p>
+                <div class="flex gap-4">
+                    <span class="material-symbols-outlined text-primary cursor-pointer">share</span>
+                    <span class="material-symbols-outlined text-primary cursor-pointer">public</span>
+                    <span class="material-symbols-outlined text-primary cursor-pointer">mail</span>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-label-md text-label-md text-primary mb-4 uppercase">Empresa</h4>
+                <ul class="space-y-2">
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md"
+                            href="#">Sobre Nós</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md"
+                            href="#">Carreiras</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md"
+                            href="#">Blog</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md"
+                            href="#">Preços</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-label-md text-label-md text-primary mb-4 uppercase">Produto</h4>
+                <ul class="space-y-2">
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md"
+                            href="#">Faturamento</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md"
+                            href="#">Contratos</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-label-md text-label-md text-primary mb-4 uppercase">Recursos</h4>
+                <ul class="space-y-2">
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md"
+                            href="#">Suporte</a></li>
+                    <li><a class="text-on-surface-variant hover:text-primary transition-colors font-body-md"
+                            href="#">Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="sm:col-span-2 md:col-span-1">
+                <h4 class="font-label-md text-label-md text-primary mb-4 uppercase">Contato</h4>
+                <p class="text-on-surface-variant font-body-md mb-2">contato@breezy.com.br</p>
+                <p class="text-on-surface-variant font-body-md">+55 (11) 99999-9999</p>
+            </div>
+        </div>
+        <div class="border-t border-outline-variant py-6 md:py-8 text-center text-on-surface-variant font-label-md text-xs md:text-sm px-4">
+            Copyright © 2024. Todos os direitos reservados.
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
